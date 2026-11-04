@@ -1,0 +1,20 @@
+.canvas {
+  display: block;
+  width: 100%;
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+.card { aspect-ratio: 10 / 7; }
+.wide { aspect-ratio: 2 / 1; }
+.lineage { aspect-ratio: 5 / 4; }
+.story { aspect-ratio: 680 / 480; }
+.probe { cursor: crosshair; }
+.slide { cursor: ew-resize; }
+.grab { cursor: grab; }
+.grab:active { cursor: grabbing; }
+
+@media (max-width: 640px) {
+  .wide { aspect-ratio: 3 / 2; }
+  .story { aspect-ratio: 1 / 1; }
+}

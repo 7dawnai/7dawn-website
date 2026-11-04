@@ -1,15 +1,17 @@
 {
   "meta": {
-    "title": "7dawn · Self-Evolving Physical AI",
-    "description": "7dawn builds self-evolving physical AI. Starting from design and simulation in commercial space, landing in industrial design, extending into manufacturing — the model keeps learning in real industry and gets more accurate with use."
+    "title": "7dawn · AI for Engineering Design and Complex Decisions",
+    "description": "7dawn brings AI agents into engineering design and complex decisions. Connect team discussions, professional computation and constrained optimization, with people guiding the important choices."
   },
   "nav": {
     "products": "Products",
-    "platform": "Platform",
-    "industries": "Industries",
+    "platform": "Technology",
+    "industries": "Solutions",
     "docs": "Docs",
-    "company": "Company",
-    "contact": "Contact us"
+    "company": "About",
+    "contact": "Request a demo",
+    "menu": "Menu",
+    "close": "Close"
   },
   "contact": {
     "email": "EMAIL",
@@ -19,8 +21,8 @@
     "label": "// 7DAWN · SINGULARITY DAWN",
     "title1": "Self-evolving",
     "title2": "physical AI",
-    "subEm": "From commercial space into industrial design and manufacturing",
-    "sub": "The model keeps learning in real industry and gets more accurate with use.",
+    "subEm": "Develop designs. Run engineering tools. Compare results.",
+    "sub": "AI built to work alongside engineers and industrial teams.",
     "cta": "Contact us",
     "scroll": "SCROLL"
   },
@@ -166,12 +168,12 @@
   },
   "cta": {
     "kicker": "— Talk to the 7dawn team —",
-    "titleBefore": "Start from the hardest",
-    "titleEm": "factory floor",
+    "titleBefore": "Start with a concrete",
+    "titleEm": "task",
     "titleAfter": ".",
-    "lead": "High-end manufacturing teams are welcome to reach out — we work closely with you on requirements and delivery.",
-    "primary": "Contact us",
-    "subject": "7dawn · Product enquiry"
+    "lead": "Bring your design or planning challenge. Together, define goals, constraints and how to verify the outcome.",
+    "primary": "Request a demo",
+    "subject": "7dawn · Product demo request"
   },
   "platform": {
     "illustrative": "Illustrative data",
@@ -284,10 +286,305 @@
     "city": "BEIJING",
     "nav": {
       "products": "Products",
-      "platform": "Platform",
-      "industries": "Industries",
+      "platform": "Technology",
+      "industries": "Solutions",
       "docs": "Docs",
-      "company": "Company"
+      "company": "About"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "7dawn · Engineering intelligence",
+      "line1": "AI for engineering",
+      "line2": "design and",
+      "line3": "complex decisions.",
+      "description": "Connect team discussions, professional computation and constrained optimization. Work with AI agents, and leave more time for judgment and creation.",
+      "explore": "Explore solutions",
+      "contact": "Request a demo",
+      "imageAlt": "Exploded satellite concept from the engineering film",
+      "figureTitle": "One design. A shared engineering task.",
+      "figureNote": "Concept illustration",
+      "routeIntro": "Start with your work"
+    },
+    "solutions": {
+      "label": "Solutions",
+      "title": "See how the work takes shape.",
+      "description": "One scenario asks what to design; the other asks how to schedule. Both require constraints, alternatives and evidence for the next decision."
+    },
+    "engineering": {
+      "name": "Engineering design & verification",
+      "type": "Product and workflow overview",
+      "title": "One constellation. Several engineering disciplines.",
+      "description": "From coverage needs to orbital design and specialist tasks. Watch engineers and agents discuss options, use tools and revise the plan using calculation results.",
+      "outputs": [
+        "Design and task plans",
+        "Computation results",
+        "Review and change records"
+      ],
+      "note": "Illustrative scenario with selected STK recordings; the complete case has not been validated end to end. Chinese audio and subtitles.",
+      "contact": "Discuss your engineering needs",
+      "subject": "7dawn · Engineering design inquiry"
+    },
+    "supply": {
+      "name": "Supply chain decisions",
+      "type": "Solution demonstration",
+      "title": "An urgent order arrives. What changes?",
+      "description": "Material availability, capacity and delivery dates affect each other. An urgent-order scenario demonstrates constrained optimization, rescheduling and comparison of the resulting plans.",
+      "outputs": [
+        "Production scheduling",
+        "Dynamic replanning",
+        "Scenario comparison"
+      ],
+      "note": "Simulated orders illustrating decision methods and plan comparison. Chinese audio and subtitles.",
+      "contact": "Discuss your planning needs",
+      "subject": "7dawn · Supply chain decision inquiry"
+    },
+    "video": {
+      "play": "Watch film · Chinese audio",
+      "error": "The film could not load. Try opening the video file directly.",
+      "open": "Open video",
+      "resume": "Resume film",
+      "replay": "Replay film",
+      "pause": "Pause and close"
+    },
+    "products": {
+      "label": "Products",
+      "title": "Coordinate in Aboard. Engineer in 3studio.",
+      "description": "Aboard supports team collaboration. 3studio handles hands-on engineering work, with context for discussions, visibility into execution and files to review.",
+      "aboard": {
+        "name": "Aboard",
+        "role": "ABOARD / TEAM WORKSPACE",
+        "description": "Engineers and agents discuss problems, divide work and track progress around a shared task. Keep people and work connected as the design changes.",
+        "features": [
+          {
+            "title": "Discuss work in context",
+            "detail": "Keep requirements, proposals and feedback with the task so the team can follow the reasoning."
+          },
+          {
+            "title": "Assign work to people and agents",
+            "detail": "Define responsibilities, required inputs and expected deliverables."
+          },
+          {
+            "title": "Follow progress and handoffs",
+            "detail": "Turn decisions into work assignments and pass the context into execution."
+          }
+        ]
+      },
+      "studio": {
+        "role": "3STUDIO / ENGINEERING WORKBENCH",
+        "description": "Open a project folder and describe the task. Agents work with files, scripts and engineering tools while you inspect the process and its outputs.",
+        "features": [
+          {
+            "title": "Specialist roles with project context",
+            "detail": "Start with templates such as satellite systems or structural engineering, then configure the working instructions."
+          },
+          {
+            "title": "Inspect each operation",
+            "detail": "View tool parameters, live output and file changes. Filter operations by running, completed or error status."
+          },
+          {
+            "title": "Keep the deliverables in the project",
+            "detail": "Browse models, scripts, charts and documents. Export conversations and tool output for review and handoff."
+          }
+        ]
+      },
+      "task": "Regional constellation · Design discussion",
+      "illustrative": "Workflow illustration",
+      "humanShort": "SE",
+      "human": "Systems engineer",
+      "request": "Compare feasible design approaches. First clarify service goals and resource constraints.",
+      "agent": "Systems agent",
+      "response": "I will organize requirements and candidate approaches, and identify inputs and deliverables for each discipline.",
+      "taskResult": "Options and responsibilities",
+      "review": "For review",
+      "execution": "Design task · Professional computation",
+      "steps": [
+        {
+          "title": "Define inputs and conditions",
+          "detail": "Requirements / Parameters / Constraints"
+        },
+        {
+          "title": "Run professional software",
+          "detail": "Execution / Process records / Outputs"
+        },
+        {
+          "title": "Review results and next steps",
+          "detail": "Results / Verification evidence / Open questions"
+        }
+      ],
+      "feedback": "Our product guides cover opening a project, configuring tools and using them in daily work.",
+      "docs": "Explore the product guides"
+    },
+    "technology": {
+      "label": "Technology",
+      "title": "Reasoning. Constraints. Physics.",
+      "description": "A design must satisfy many conditions at once. We model task reasoning, constrained optimization and physical response separately, then connect them with specialist solvers.",
+      "reason": {
+        "tag": "01 / AGENTIC REASONING",
+        "title": "Engineering reasoning",
+        "description": "Identify the engineering questions, map dependencies and plan tool use. Break long tasks into steps with clear responsibilities.",
+        "input": "Requirements, engineering knowledge, existing designs",
+        "output": "Technical approach, task breakdown, tool plan",
+        "boundary": "Engineers review the decisions at key points."
+      },
+      "optimize": {
+        "tag": "02 / CONSTRAINED OPTIMIZATION",
+        "title": "Constrained optimization",
+        "description": "Schedules, costs and resources compete. Combine neural methods with optimization algorithms to search for better combinations within hard constraints.",
+        "input": "Objectives, resource limits, candidate parameters",
+        "output": "Feasible options, trade-offs, constraint checks",
+        "boundary": "Evaluate both solution quality and constraint satisfaction."
+      },
+      "physics": {
+        "tag": "03 / PHYSICS MODELING",
+        "title": "Physical response prediction",
+        "description": "Learn how design parameters affect physical behaviour. Estimate candidate performance to focus detailed calculations on promising designs.",
+        "input": "Geometry, materials, loads and operating conditions",
+        "output": "Response predictions, candidate selection",
+        "boundary": "Use within validated conditions; verify critical designs with specialist simulation."
+      },
+      "toolsLabel": "Connect the tools engineers already use.",
+      "toolsNote": "Engineering integrations require Windows, locally installed software and its license. Select a tool for its supported scope.",
+      "input": "Input",
+      "output": "Output",
+      "toolRoles": [
+        "Numerical computing & system simulation",
+        "Orbits, access & coverage",
+        "Structural & electromagnetic simulation",
+        "Parametric CAD & assemblies",
+        "Meshing & finite-element preprocessing",
+        "Modal, static & buckling analysis"
+      ]
+    },
+    "learning": {
+      "label": "Continuous improvement",
+      "title": "Build on the work already done.",
+      "description": "Which methods worked? Which conditions caused errors? Which results are worth keeping? These questions guide our self-evolution work, with separate paths for reusing experience and improving models.",
+      "experience": {
+        "title": "Experience reuse",
+        "note": "Keep the useful methods",
+        "steps": [
+          "Feedback and review",
+          "Methods and checklists",
+          "Reuse in the next task"
+        ]
+      },
+      "model": {
+        "title": "Model improvement",
+        "note": "Verify before upgrading",
+        "steps": [
+          "Data and training",
+          "Evaluation and regression",
+          "Upgrade when ready"
+        ]
+      },
+      "boundary": "Both paths are under development. Reviewed methods can be reused; model updates require training and independent evaluation."
+    },
+    "company": {
+      "label": "About 7dawn",
+      "title": "Model expertise. Engineering experience.",
+      "description": "Our team brings experience in large-model training, EDA commercialization and aerospace programs. Starting with commercial-space design and simulation, we connect algorithms with engineering tools and work practices, extending toward broader industrial design and decision problems.",
+      "titleBefore": "Model expertise.",
+      "titleAfter": "Engineering experience."
+    },
+    "contact": {
+      "label": "Talk to the 7dawn team",
+      "title": "Start with a concrete task.",
+      "description": "Bring your design or planning challenge. Together, define goals, constraints and how to verify the outcome.",
+      "subject": "7dawn · Product demo request",
+      "button": "Request a demo",
+      "note": "Discuss your requirements and a demo time by email"
+    },
+    "story": {
+      "title": "From coverage needs",
+      "titleEnd": "to a design ready for review.",
+      "lead": "Consider a satellite constellation: define coverage needs, compare orbital designs, run the analysis, and put the trade-offs in front of an engineer.",
+      "steps": [
+        {
+          "title": "Define the problem",
+          "description": "Which regions? What coverage? What resources? Turn requirements into design inputs and constraints."
+        },
+        {
+          "title": "Find feasible designs",
+          "description": "Compare orbital configurations and parameters. Filter out infeasible options and select candidates for analysis."
+        },
+        {
+          "title": "Run the engineering tools",
+          "description": "Build a scenario in STK and analyse coverage. Check the proposed design against computed results."
+        },
+        {
+          "title": "Review the evidence",
+          "description": "Compare designs, calculation files and open questions. Engineers review the results and decide what to change."
+        }
+      ],
+      "figureAlt": "Constellation design illustration: mark the service region, filter candidate orbital planes, compute coverage for the chosen design, then compare coverage across three designs.",
+      "caption": "Concept illustration. Coverage curves are computed live from a simplified geometric model, not from a real design; see the engineering film below for actual tool use.",
+      "labels": {
+        "region": "Service region",
+        "candidates": "Candidate planes",
+        "coverage": "Region coverage",
+        "plans": [
+          "Design A",
+          "Design B",
+          "Design C"
+        ],
+        "review": "Sent for review"
+      }
+    },
+    "figures": {
+      "reason": {
+        "alt": "Task dependency graph: a requirement splits into orbit, payload and structure tasks, then STK, MATLAB, Creo and Ansys runs, executed in dependency order, with the resulting schedule below.",
+        "nodes": [
+          "Req.",
+          "Orbit",
+          "Payload",
+          "Structure",
+          "STK",
+          "Power",
+          "Creo",
+          "MATLAB",
+          "Ansys",
+          "Review"
+        ],
+        "schedule": "Execution order"
+      },
+      "optimize": {
+        "alt": "Constrained optimization in a two-parameter design space: isolines show the objective, hatched areas violate constraints, and candidates converge on the optimum at the feasible boundary.",
+        "feasible": "Feasible",
+        "optimum": "Constrained optimum"
+      },
+      "physics": {
+        "alt": "A tapered cantilever deforming under load, shaded by stress. Below, predicted tip deflection against load position, with solver check points.",
+        "predict": "Prediction",
+        "verify": "Solver check"
+      },
+      "experience": {
+        "alt": "Three task runs: rework in the first run is reviewed and filed as methods; later runs apply them at the same step, so rework drops.",
+        "runs": [
+          "Run 1",
+          "Run 2",
+          "Run 3"
+        ],
+        "review": "Review",
+        "library": "Methods & checks"
+      },
+      "model": {
+        "alt": "Model upgrade: add samples where data is sparse, evaluate the candidate on every case, send it back on any regression, and replace the current model only when every case passes.",
+        "data": "Training data",
+        "candidate": "Candidate",
+        "current": "Current model",
+        "pass": "All pass · upgrade",
+        "fail": "Regression · back"
+      },
+      "company": {
+        "alt": "Experience in large-model training, EDA commercialization and aerospace programs converging into one body of work.",
+        "sources": [
+          "Large-model training",
+          "EDA commercialization",
+          "Aerospace programs"
+        ],
+        "target": "Industrial design & decisions"
+      }
     }
   }
 }

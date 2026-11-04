@@ -1,5 +1,9 @@
 # Design System Inspired by xAI
 
+> 2026-11-04 预览反馈更正：用户明确偏好原网站风格和动效，否定首轮深蓝琥珀改版。新版首页继续沿用下列黑白规范、居中大字首屏、留白及现有 FogCanvas、ScrollReveal、SpotlightCard；新叙事和两支视频融入原有版式。影片保持自身色彩，不能据此改动整站配色。当前仅本地预览，未发布。见 [首页预览说明](docs/2026-11-04-官网首页预览说明.md)。
+
+> 2026-11-04 第三轮：最新要求允许克制的可逆滚动动效。首页新增一处工程流程滚动示意，保留原动效；视频封面统一灰度，点击播放时保留原片颜色。手机与减少动态效果模式直接展示完整内容。参见 [设计参考与第三轮调整](docs/2026-11-04-官网设计参考与第三轮调整.md)。
+
 ## 1. Visual Theme & Atmosphere
 
 xAI's website is a masterclass in dark-first, monospace-driven brutalist minimalism -- a design system that feels like it was built by engineers who understand that restraint is the ultimate form of sophistication. The entire experience is anchored to an almost-black background (`#1f2228`) with pure white text (`#ffffff`), creating a high-contrast, terminal-inspired aesthetic that signals deep technical credibility. There are no gradients, no decorative illustrations, no color accents competing for attention. This is a site that communicates through absence.

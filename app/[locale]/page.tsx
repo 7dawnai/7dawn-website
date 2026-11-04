@@ -1,15 +1,7 @@
 import { setRequestLocale } from "next-intl/server";
 import Nav from "@/components/Nav";
-import Hero from "@/components/Hero";
-import TrustBar from "@/components/TrustBar";
-import Problem from "@/components/Problem";
-import Products from "@/components/Products";
-import PlatformDossier from "@/components/PlatformDossier";
-import CapabilityMatrix from "@/components/CapabilityMatrix";
-import Evolution from "@/components/Evolution";
-import Industries from "@/components/Industries";
-import Company from "@/components/Company";
-import CTAContact from "@/components/CTAContact";
+import HomeContent from "@/components/HomeContent";
+import styles from "@/components/HomeContent.module.css";
 import Footer from "@/components/Footer";
 
 export default async function Home({
@@ -21,21 +13,10 @@ export default async function Home({
   setRequestLocale(locale);
 
   return (
-    <>
+    <div className={styles.site}>
       <Nav />
-      <main>
-        <Hero />
-        <TrustBar />
-        <Problem />
-        <Products />
-        <PlatformDossier />
-        <CapabilityMatrix />
-        <Evolution />
-        <Industries />
-        <Company />
-        <CTAContact />
-      </main>
+      <HomeContent />
       <Footer />
-    </>
+    </div>
   );
 }

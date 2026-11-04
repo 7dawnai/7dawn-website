@@ -44,3 +44,7 @@ yarn-error.log*
 
 # private decks / source material
 raw/
+
+# Local-only homepage review films
+public/_preview-media/
+.playwright-mcp/

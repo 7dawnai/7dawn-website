@@ -6,9 +6,9 @@ export default function Footer() {
   const locale = useLocale();
 
   const links = [
+    { href: `/${locale}#industries`, label: t("nav.industries") },
     { href: `/${locale}#products`, label: t("nav.products") },
     { href: `/${locale}#platform`, label: t("nav.platform") },
-    { href: `/${locale}#industries`, label: t("nav.industries") },
     { href: `/${locale}#company`, label: t("nav.company") },
     { href: `/${locale}/docs`, label: t("nav.docs"), route: true },
   ];

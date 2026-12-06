@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 12 450 104" width="450" height="104" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">7Dawn</title>
+  <defs>
+    <linearGradient id="sunrise-grad" gradientUnits="userSpaceOnUse" x1="131" y1="0" x2="307" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.24" stop-color="#fff" stop-opacity="0.45"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="0.76" stop-color="#fff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g data-part="sunrise">
+    <!-- single closed crescent: top edge peaks y=22, bottom y=26.5; ends taper to 0 -->
+    <path data-part="sunrise-arc" fill="url(#sunrise-grad)" d="M131 38Q219 6 307 38Q219 15 131 38Z"/>
+  </g>
+
+  <g data-part="wordmark" fill="none" stroke="#fff" stroke-width="5.4" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2">
+    <!-- 7: flat head, diagonal with a short dawn slit -->
+    <g data-part="seven">
+      <path data-part="7-head" pathLength="1" d="M0 52.7H54L38.75 80"/>
+      <path data-part="7-foot" d="M35.96 85L22 110"/>
+    </g>
+    <!-- D: straight stem, flat-shouldered bowl -->
+    <path data-part="d-stem" d="M92.7 50V110"/>
+    <path data-part="d-bowl" pathLength="1" d="M95.4 52.7H118C136 52.7 145.3 64 145.3 80C145.3 96 136 107.3 118 107.3H95.4"/>
+    <!-- A: barless pointed Λ, width ≈ cap height, apex beveled to y≈50 -->
+    <path data-part="a-peak" pathLength="1" d="M182 110L212 52.5L242 110"/>
+    <!-- W: lowered middle peak, wider than A -->
+    <path data-part="w" pathLength="1" d="M272 50L288 110L311 66L334 110L350 50"/>
+    <!-- N: outer width ≈ cap height -->
+    <path data-part="n-left" d="M382.7 50V110"/>
+    <path data-part="n-diag" fill="#fff" stroke="none"
+          d="M382.7 50H386.29L435.3 105.9V110H431.71L382.7 54.1Z"/>
+    <path data-part="n-right" d="M435.3 50V110"/>
+  </g>
+</svg>

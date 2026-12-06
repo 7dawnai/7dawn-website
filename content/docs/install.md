@@ -5,12 +5,12 @@ description: 按电脑平台下载 3Studio，核对安装包、发布清单与�
 
 # 下载与安装
 
-截至 2026 年 12 月 7 日，Windows x64 与 Apple 芯片 Mac 的公开安装包均为 3Studio `0.1.1`，构建号为 `b6953716127d`。对照教程或提交问题时，请同时记录平台与构建号。
+截至 2026 年 12 月 7 日，Windows x64 与 Apple 芯片 Mac 的公开安装包均为 3Studio `0.1.2`，构建号为 `e4f04ec599a9`。对照教程或提交问题时，请同时记录平台与构建号。
 
 | 平台 | 公开安装包 | 发布清单 |
 | --- | --- | --- |
-| Windows x64 | [下载 EXE](https://3studio.7dawn.ai/desktop/windows-x64/0.1.1-b6953716127d/3studio-setup.exe) · `b6953716127d` | [Windows x64 清单](https://3studio.7dawn.ai/desktop/windows-x64/latest.json) |
-| Apple 芯片 Mac | [下载 PKG](https://3studio.7dawn.ai/desktop/darwin-arm64/0.1.1-b6953716127d/3studio-setup.pkg) · `b6953716127d` | [Apple 芯片 Mac 清单](https://3studio.7dawn.ai/desktop/darwin-arm64/latest.json) |
+| Windows x64 | [下载 EXE](https://3studio.7dawn.ai/desktop/windows-x64/0.1.2-e4f04ec599a9/3studio-setup.exe) · `e4f04ec599a9` | [Windows x64 清单](https://3studio.7dawn.ai/desktop/windows-x64/latest.json) |
+| Apple 芯片 Mac | [下载 PKG](https://3studio.7dawn.ai/desktop/darwin-arm64/0.1.2-e4f04ec599a9/3studio-setup.pkg) · `e4f04ec599a9` | [Apple 芯片 Mac 清单](https://3studio.7dawn.ai/desktop/darwin-arm64/latest.json) |
 
 使用 Mac 时，先在「关于本机」确认芯片类型。上表 PKG 适用于 Apple 芯片。截至上述日期，未在公开渠道查到 Intel Mac 安装包。如需组织内部分发，请联系管理员。
 

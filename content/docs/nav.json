@@ -5,6 +5,7 @@
       "pages": [
         { "path": "overview.md", "title": "3Studio 使用文档" },
         { "path": "install.md", "title": "下载与安装" },
+        { "path": "model-setup.md", "title": "配置模型" },
         { "path": "getting-started.md", "title": "完成第一次工程任务" }
       ]
     },
@@ -33,7 +34,7 @@
     {
       "title": "设置与扩展",
       "pages": [
-        { "path": "guides/settings.md", "title": "模型、主题与通知" },
+        { "path": "guides/settings.md", "title": "会话模型、主题与通知" },
         { "path": "guides/commercial-license.md", "title": "商业版授权" },
         { "path": "guides/mcp.md", "title": "MCP 扩展工具" },
         { "path": "guides/headless.md", "title": "3Studio CLI 与部署" }

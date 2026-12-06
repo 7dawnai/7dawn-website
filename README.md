@@ -9,7 +9,7 @@ AI + 商业航天创业公司 7dawn 的官方网站。单页面双语设计。
 - Next.js 15 App Router + TypeScript
 - Tailwind CSS v4
 - next-intl（中英双语路由）
-- Geist Mono / Geist Sans / Noto Sans SC（next/font 自托管）
+- Geist Mono、Geist 和 Noto Sans SC（通过 Fontsource 随站点打包并自托管）
 - 原生 WebGL（Hero 鼠标光雾效果）
 - IntersectionObserver（滚动渐入动画）
 

@@ -1,29 +1,27 @@
 {
   "sections": [
     {
-      "title": "快速上手",
+      "title": "开始使用",
       "pages": [
-        { "path": "getting-started.md", "title": "快速上手" }
+        { "path": "overview.md", "title": "3Studio 使用文档" },
+        { "path": "install.md", "title": "下载与安装" },
+        { "path": "getting-started.md", "title": "完成第一次工程任务" }
       ]
     },
     {
-      "title": "功能指南",
+      "title": "项目与 Agent",
       "pages": [
-        { "path": "guides/chat.md", "title": "与 Agent 对话" },
-        { "path": "guides/agents.md", "title": "Agent 与会话管理" },
-        { "path": "guides/computer-panel.md", "title": "Computer 面板" },
-        { "path": "guides/files.md", "title": "工作区与文件" },
-        { "path": "guides/replay.md", "title": "回放" },
-        { "path": "guides/settings.md", "title": "设置与通知" },
-        { "path": "guides/commercial-license.md", "title": "商业版授权" },
-        { "path": "guides/mcp.md", "title": "MCP 扩展工具" },
-        { "path": "guides/mbse.md", "title": "MBSE 系统建模" }
+        { "path": "guides/files.md", "title": "项目与文件" },
+        { "path": "guides/agents.md", "title": "Agent、私聊与群聊" },
+        { "path": "guides/chat.md", "title": "给 Agent 派工" },
+        { "path": "guides/computer-panel.md", "title": "查看工作过程与诊断" },
+        { "path": "guides/artifact-delivery.md", "title": "复核工程结果" }
       ]
     },
     {
-      "title": "支持的 CAE/CAD 软件",
+      "title": "工业软件",
       "pages": [
-        { "path": "guides/cae-overview.md", "title": "概览与通用设置" },
+        { "path": "guides/cae-overview.md", "title": "连接工业软件" },
         { "path": "guides/matlab.md", "title": "MATLAB 与 Simulink" },
         { "path": "guides/stk.md", "title": "STK" },
         { "path": "guides/ansys.md", "title": "Ansys" },
@@ -33,9 +31,18 @@
       ]
     },
     {
-      "title": "常见问题",
+      "title": "设置与扩展",
       "pages": [
-        { "path": "faq.md", "title": "常见问题" }
+        { "path": "guides/settings.md", "title": "模型、主题与通知" },
+        { "path": "guides/commercial-license.md", "title": "商业版授权" },
+        { "path": "guides/mcp.md", "title": "MCP 扩展工具" },
+        { "path": "guides/headless.md", "title": "3Studio CLI 与部署" }
+      ]
+    },
+    {
+      "title": "排障",
+      "pages": [
+        { "path": "faq.md", "title": "常见问题与排障" }
       ]
     }
   ]

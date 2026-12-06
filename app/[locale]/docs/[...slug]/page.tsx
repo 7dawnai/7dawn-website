@@ -41,11 +41,11 @@ export default async function DocPage({
     <>
       <Nav />
       <main className="mx-auto flex max-w-[1100px] items-start gap-12 px-6 pt-28 pb-24 md:px-12">
-        <aside className="sticky top-28 hidden w-56 shrink-0 lg:block">
+        <aside lang="zh-CN" className="sticky top-28 hidden w-56 shrink-0 lg:block">
           <DocsNav nav={nav} activeSlug={activeSlug} locale={locale} />
         </aside>
         <div className="min-w-0 max-w-[720px] flex-1">
-          <details className="mb-8 border border-white/10 lg:hidden">
+          <details lang="zh-CN" className="mb-8 border border-white/10 lg:hidden">
             <summary className="cursor-pointer px-4 py-3 font-mono text-xs uppercase tracking-[2px] text-white/50">
               目录
             </summary>
@@ -53,7 +53,14 @@ export default async function DocPage({
               <DocsNav nav={nav} activeSlug={activeSlug} locale={locale} />
             </div>
           </details>
-          <DocsMarkdown body={doc.body} currentDir={currentDir} locale={locale} />
+          {locale === "en" && (
+            <p className="mb-6 text-sm text-white/70">
+              This documentation is currently available in Chinese.
+            </p>
+          )}
+          <article lang="zh-CN">
+            <DocsMarkdown body={doc.body} currentDir={currentDir} locale={locale} />
+          </article>
         </div>
       </main>
       <Footer />

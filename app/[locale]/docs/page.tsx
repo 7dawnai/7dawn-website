@@ -6,5 +6,5 @@ export default async function DocsIndex({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  redirect(`/${locale}/docs/getting-started`);
+  redirect(`/${locale}/docs/overview`);
 }

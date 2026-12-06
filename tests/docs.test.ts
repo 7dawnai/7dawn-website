@@ -56,7 +56,8 @@ describe("content/docs consistency", () => {
     }
   }
 
-  it("redirect target getting-started exists", () => {
+  it("provides the overview and keeps the previous entry page", () => {
+    expect(loadDoc(["overview"])).not.toBeNull();
     expect(loadDoc(["getting-started"])).not.toBeNull();
   });
 

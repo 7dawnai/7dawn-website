@@ -13,20 +13,37 @@ description: 在 3Studio 中接入可用模型并完成首次对话验证，为�
 
 如果设置显示「模型与额度」，请用组织分配的模型。按提示完成授权，查看剩余额度，然后到会话里发一条测试消息。[商业版授权](./guides/commercial-license.md)
 
-## 自行配置「模型」或「LLM」
+## 配置模型
 
-准备服务商提供的 API Key，或向管理员索取内网模型服务的连接信息。然后打开设置中的模型厂商页面。
+在「设置」中打开「模型」（较早版本为「LLM」），进入模型厂商页面。根据模型服务的来源，选择下面一种方式。
 
-1. 点击「新增厂商」，按服务来源填写信息。
-   - 选择已有预设（例如界面中的 DeepSeek 或 Kimi Code Plan (cn)）时，预设已提供 Base URL，只需填入 API Key（服务凭证）。
-   - 选择「自定义」时，填入管理员或服务商给出的协议（OpenAI 兼容或 Anthropic 兼容）、Base URL、准确的模型 ID 和按协议所需的 API Key。Base URL 需符合服务商版本前缀规范，例如 OpenAI 兼容服务常用 `/v1`。无需鉴权的 OpenAI 兼容本地端点可留空 Key，Anthropic 兼容端点必须填写 Key。
-2. 启用至少一个模型。列表中没有你要用的模型时，按服务商提供的模型 ID 手动添加。需要 Agent 读写文件或调用工程软件时，选择支持工具调用的模型，并确认服务端也启用了这项能力。
-3. 点击「测试连接」，按提示检查地址、鉴权和模型，再保存配置。以后改 API Key 或地址时，等正在运行的任务结束再保存，以免模型引擎重启中断任务。
-4. 回到厂商列表，在「默认模型」下拉框中选择已启用的模型。
+### 企业内部模型配置
+
+向管理员获取内部模型服务的接口协议（OpenAI 兼容或 Anthropic 兼容）、服务地址（Base URL）、模型 ID 和所需的 API Key。点击「新增厂商」，选择「自定义」，按管理员提供的信息填写并添加模型。无需鉴权的 OpenAI 兼容端点可留空 API Key，Anthropic 兼容端点须填写 API Key。
+
+### 公共模型提供商配置
+
+在服务商的官方控制台创建 API Key。回到 3Studio，点击「新增厂商」，选择表中对应的预设，填入 API Key。预设会自动填入服务地址。若你的账号使用单独的服务地址，或下拉框里没有对应预设，选择「自定义」，按服务商文档填写协议、Base URL 和 API Key。
+
+| 服务商 | 在 3Studio 中选择 | 配置要点 | 官方入口 |
+| --- | --- | --- | --- |
+| DeepSeek | `DeepSeek` | 使用 DeepSeek 开放平台的 API Key。 | [创建 API Key](https://platform.deepseek.com/api_keys) · [接入文档](https://api-docs.deepseek.com/zh-cn/) |
+| 月之暗面 · Kimi 开放平台 | `Kimi (cn)` | 按量付费，使用中国站开放平台的 API Key。 | [创建 API Key](https://platform.kimi.com/console/api-keys) · [接入文档](https://platform.kimi.com/docs/get-api-key) |
+| 月之暗面 · Kimi Code | `Kimi Code Plan (cn)` | 使用订阅权益中的 Kimi Code API Key。它和开放平台的 Key 各自独立。 | [Kimi Code 控制台](https://www.kimi.com/code/console) · [接入文档](https://www.kimi.com/code/docs/) |
+| 阿里云百炼 · 通义千问 | `通义千问 (DashScope)` | 预设对应北京地域。其他地域或业务空间专属地址可用「自定义」，地址和 Key 要匹配。 | [获取 API Key](https://help.aliyun.com/zh/model-studio/get-api-key) · [接入文档](https://help.aliyun.com/zh/model-studio/compatibility-of-openai-with-dashscope) |
+| 火山引擎 · 豆包 | `豆包 (火山方舟)` | 在火山方舟创建 API Key，并开通要使用的模型。 | [创建 API Key](https://ark.volcengine.com/region:cn-beijing/apikey) · [接入文档](https://console.volcengine.com/ark/region:cn-beijing/docs/quick-start) |
+| 智谱 AI · GLM | `智谱 GLM` | 使用智谱开放平台的模型标准 API Key。 | [创建 API Key](https://bigmodel.cn/usercenter/proj-mgmt/apikeys) · [接入文档](https://docs.bigmodel.cn/cn/guide/start/quick-start) |
+| MiniMax | `MiniMax 中国` | 按量调用时使用中国站的按量 API Key。订阅套餐的 Key 单独管理。 | [创建 API Key](https://platform.minimax.cn/console/keys) · [接入文档](https://platform.minimax.cn/docs/api-reference/api-overview) |
 
 只在应用设置中填写 API Key。分享项目、截图或诊断材料前，检查其中是否有凭证。
 
-## 发一条短消息验证
+## 启用模型并验证连接
+
+自行新增厂商后，按下面的步骤启用模型。商业版用户完成授权后可直接发送测试消息。
+
+1. 启用至少一个模型。如果列表里没有所需模型，按管理员或服务商提供的模型 ID 手动添加。需要 Agent 读写文件或调用工程软件时，选择支持工具调用的模型，并确认服务端也启用了这项能力。
+2. 点击「测试连接」，按提示检查地址、鉴权和模型，再保存配置。以后改 API Key 或地址时，等正在运行的任务结束再保存，以免模型引擎重启中断任务。
+3. 回到厂商列表，在「默认模型」下拉框中选择已启用的模型。
 
 保存配置或完成商业版授权后，发一句「请只回复‘连接正常’」，确认能收到回复。
 
